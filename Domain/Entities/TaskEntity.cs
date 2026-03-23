@@ -29,7 +29,7 @@ public class TaskEntity
     public void UpdateTitle(string newTitle)
     {
         if (Completed)
-            throw new InvalidOperationException("No se puede modificar una tarea completada.");
+            throw new InvalidOperationException("No se puede modificar una Tarea completada.");
 
         Title = ValidateTitle(newTitle);
     }

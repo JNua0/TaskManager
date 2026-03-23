@@ -1,0 +1,20 @@
+using System;
+using TaskManager.Domain.Entities;
+using TaskManager.Domain.Interfaces;
+
+namespace TaskManager.Application.UseCases;
+
+public class GetAllTasksUseCase
+{
+    private readonly ITaskRepository _repository;
+
+    public GetAllTasksUseCase(ITaskRepository repository)
+    {
+        _repository = repository;
+    }
+
+    public async Task<IEnumerable<TaskEntity>> ExecuteAsync()
+    {
+        return await _repository.GetAllAsync();
+    }
+}
