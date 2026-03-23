@@ -8,6 +8,7 @@ public class TaskEntity
     public string Title { get; private set; } = string.Empty;
     public bool Completed { get; private set; }
     public DateTime CreatedAt { get; private set; }
+    public DateTime? CompletedAt { get; private set; } = null;
 
     public TaskEntity(string title)
     {
@@ -22,6 +23,7 @@ public class TaskEntity
             throw new InvalidOperationException("La Tarea ya se ha completado.");
         
         Completed = true;
+        CompletedAt = DateTime.UtcNow;
     }
 
     public void UpdateTitle(string newTitle)

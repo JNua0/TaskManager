@@ -1,7 +1,7 @@
 # Entity
 ### ¿Qué es una Entity o Entidad?
 
-Una entidad es una **objeto** que representa un concepto de la _capa de Dominio_ de la aplicación. Dicho concepto debe ser único y perdurable en el tiempo.
+Una entidad es un **objeto** que representa un concepto de la _capa de Dominio_ de la aplicación. Dicho concepto debe ser único y perdurable en el tiempo.
 
 >Muchos objetos no se definen por sus atributos sino por su continuidad en el tiempo y por su identidad. Eric Evans. Domain Drivern Design.
 
