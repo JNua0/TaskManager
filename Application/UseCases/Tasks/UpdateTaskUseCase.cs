@@ -18,7 +18,7 @@ public class UpdateTaskUseCase
         var task = await _repository.GetByIdAsync(id);
 
         if (task == null)
-            throw new KeyNotFoundException($"No se encontró la Tarea con el ID: {id}");
+            throw new KeyNotFoundException($"No es posible actualizar el título de la Tarea con el ID: {id}, no se encontro.");
 
         task.UpdateTitle(newTitle);
 

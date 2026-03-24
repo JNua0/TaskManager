@@ -18,9 +18,10 @@ public class CompleteTaskUseCase
         var task = await _repository.GetByIdAsync(id);
 
         if (task == null)
-            throw new KeyNotFoundException($"No se encontró la tarea con ID: {id}");
+            throw new KeyNotFoundException($"No se pudo completar la Tarea con el ID: {id}, no se encontro.");
 
         task.MarkAsCompleted();
+        
         await _repository.UpdateAsync(task);
         await _repository.SaveChangesAsync();
     }
