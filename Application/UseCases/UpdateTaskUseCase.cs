@@ -18,11 +18,12 @@ public class UpdateTaskUseCase
         var task = await _repository.GetByIdAsync(id);
 
         if (task == null)
-            throw new InvalidOperationException($"No se encontró la Tarea con el ID: {id}");
+            throw new KeyNotFoundException($"No se encontró la Tarea con el ID: {id}");
 
         task.UpdateTitle(newTitle);
 
         await _repository.UpdateAsync(task);
+        await _repository.SaveChangesAsync();
 
         return task;
     }

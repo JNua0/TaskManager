@@ -9,4 +9,5 @@ public interface ITaskRepository
     Task<TaskEntity?> GetByIdAsync(Guid id);
     Task AddAsync(TaskEntity task);
     Task UpdateAsync(TaskEntity task);
+    Task SaveChangesAsync();
 }
