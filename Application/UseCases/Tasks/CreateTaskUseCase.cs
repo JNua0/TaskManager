@@ -18,7 +18,6 @@ public class CreateTaskUseCase
         var task = new TaskEntity(title);
         
         await _repository.AddAsync(task);
-        await _repository.SaveChangesAsync();
         
         return task;
     }

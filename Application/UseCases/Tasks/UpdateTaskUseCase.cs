@@ -23,7 +23,6 @@ public class UpdateTaskUseCase
         task.UpdateTitle(newTitle);
 
         await _repository.UpdateAsync(task);
-        await _repository.SaveChangesAsync();
 
         return task;
     }

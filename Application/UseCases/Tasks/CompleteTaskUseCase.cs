@@ -23,6 +23,5 @@ public class CompleteTaskUseCase
         task.MarkAsCompleted();
         
         await _repository.UpdateAsync(task);
-        await _repository.SaveChangesAsync();
     }
 }
