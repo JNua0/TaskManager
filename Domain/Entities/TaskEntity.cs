@@ -42,13 +42,13 @@ public class TaskEntity
         var cleanTitle = title.Trim();
 
         if (string.IsNullOrWhiteSpace(cleanTitle))
-            throw new ArgumentException("El Título no puede estar vacío.", nameof(title));
+            throw new ArgumentException("El Título no puede estar vacío.");
 
         if (cleanTitle.Length < 5)
-            throw new ArgumentException("El Título debe tener al menos 5 caracteres.", nameof(title));
+            throw new ArgumentException("El Título debe tener al menos 5 caracteres.");
 
         if (cleanTitle.Length > 50)
-            throw new ArgumentException("El Título no puede exceder 50 caracteres.", nameof(title));
+            throw new ArgumentException("El Título no puede exceder 50 caracteres.");
 
         return cleanTitle;
     }

@@ -13,7 +13,7 @@ public class CreateTaskUseCase
         _repository = repository;
     }
 
-    public async Task<TaskEntity> ExecuteAsync(string title)
+    public async Task<TaskEntity> ExecuteAsync(string? title)
     {
         var task = new TaskEntity(title);
         
