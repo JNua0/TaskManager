@@ -11,4 +11,5 @@ public interface ITaskRepository
     Task<IEnumerable<TaskEntity>> GetIncompleteAsync();
     Task AddAsync(TaskEntity task);
     Task UpdateAsync(TaskEntity task);
+    Task DeleteAsync(Guid id);
 }

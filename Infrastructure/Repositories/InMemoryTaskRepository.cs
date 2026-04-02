@@ -45,4 +45,14 @@ public class InMemoryTaskRepository : ITaskRepository
     {
         return Task.CompletedTask;
     }
+
+    public Task DeleteAsync(Guid id)
+    {
+        var removed = _tasks.RemoveAll(t => t.Id == id);
+    
+        if (removed == 0)
+            throw new KeyNotFoundException("Tarea no encontrada.");
+    
+        return Task.CompletedTask;
+    }
 }

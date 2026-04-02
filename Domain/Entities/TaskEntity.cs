@@ -8,9 +8,9 @@ public class TaskEntity
     public string Title { get; private set; } = string.Empty;
     public bool Completed { get; private set; }
     public DateTime CreatedAt { get; private set; }
-    public DateTime? CompletedAt { get; private set; } = null;
+    public DateTime? CompletedAt { get; private set; }
 
-    public TaskEntity(string title)
+    public TaskEntity(string? title)
     {
         Title = ValidateTitle(title);
         Id = Guid.NewGuid();

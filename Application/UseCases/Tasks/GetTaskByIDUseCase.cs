@@ -2,7 +2,7 @@ using System;
 using TaskManager.Domain.Entities;
 using TaskManager.Domain.Interfaces;
 
-namespace TaskManager.Application.UseCases;
+namespace TaskManager.Application.UseCases.Tasks;
 
 public class GetTaskByIDUseCase
 {
