@@ -14,9 +14,6 @@ public class DeleteCompletedTasksUseCase
 
     public async Task ExecuteAsync()
     {
-        var compleredTasks = await _repository.GetCompletedAsync();
-
-        foreach (var task in compleredTasks)
-            await _repository.DeleteAsync(task.Id);
+        await _repository.DeleteCompletedAsync();
     }
 }

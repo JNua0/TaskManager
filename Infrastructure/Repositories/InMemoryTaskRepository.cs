@@ -55,4 +55,10 @@ public class InMemoryTaskRepository : ITaskRepository
     
         return Task.CompletedTask;
     }
+
+    public Task DeleteCompletedAsync()
+    {
+        _tasks.RemoveAll(t => t.Completed);
+        return Task.CompletedTask;
+    }
 }

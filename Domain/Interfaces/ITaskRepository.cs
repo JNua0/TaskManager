@@ -12,4 +12,5 @@ public interface ITaskRepository
     Task AddAsync(TaskEntity task);
     Task UpdateAsync(TaskEntity task);
     Task DeleteAsync(Guid id);
+    Task DeleteCompletedAsync();
 }
